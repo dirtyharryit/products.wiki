@@ -23,6 +23,8 @@ Right now, it has drivers for 3 display devices:
 
 Planter core application emits "events" instead of directly communicating with the display, so writing new drivers is very easy. The only limitation is that the device has to use GPIO, not HDMI.
 
+Also, it's easy to customize Planter by changing LED order and colors for particular events (each driver has a file with mapping between logical events and physical display details, that can be edited to fit your preferences).
+
 ### Examples
 
 This is the example look of Raspberry Pi 3B/3B+ with Pimoroni Blinkt!, in some random enclosure, with all LEDs enabled into random/demo colors:
