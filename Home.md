@@ -2,7 +2,7 @@
 
 #### See the individual hardware products:
 
-1. [Planter](Planter) - USB data interception/planting device, based on Raspberry Pi with Pimoroni Blinkt (or similar hardware).
+1. [Planter](Planter) - USB data interception/planting device, based on Raspberry Pi with Pimoroni Blinkt (or similar [hardware](Planter-hardware)).
 
 2. Kali - computer drive enumeration and fast data interception solution, based on Kali Linux.
 
