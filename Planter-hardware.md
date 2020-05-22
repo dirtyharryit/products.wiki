@@ -29,4 +29,16 @@ This is the actual [recommended enclosure](https://botland.com.pl/pl/obudowy-do-
 
 ![Enclosure](https://botland.com.pl/71941-large_default/obudowa-raspberry-pi-model-3b3b2b-simple-przezroczysta-matowa.jpg)
 
+# Power source
 
+When run on SBC-class hardware like Raspberry Pi, Planter is powered from USB - either from AC adapter, power bank, or even external computer via normal USB port. However in the field, the most typical scenario is powering it from power bank.
+
+There are 2 types of power banks:
+- ones with some kind of "protection", that will turn off after a few seconds, when the connected device doesn't respond in any way on USB data line (eg. most PQI power banks, otherwise very good, behave like this)
+- ones without such protections - and only such models will work properly with Raspberry Pi
+
+#### Recommended power banks
+
+- Anker PowerCore Slim 5000
+
+# Which hardware should I choose?
