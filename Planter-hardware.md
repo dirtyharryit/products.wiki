@@ -5,9 +5,9 @@ Dirty Harry Planter is designed to be run on any recent Debian/Raspbian/Ubuntu v
 It was tested with the following hardware:
 
 - Raspberry Pi 3B/3B+/4B (Raspbian Jessie/Stretch/Buster or Ubuntu 20.04 LTS)
-- Raspberry Pi Zero (earlier versions, no photo support, 
+- Raspberry Pi Zero (tested with earlier versions, no support for OpenCV-based modules)
 - Asus TinkerBoard (TinkerOS based on Debian Stretch)
-- NanoPi NEO2 (customized Ubuntu 16.04 LTS)
+- [NanoPi NEO2](https://botland.com.pl/pl/moduly-nanopi/8582-nanopi-neo2-allwinner-h5-quad-core-1ghz-512mb-ram.html?search_query=neo2&results=2) (customized Ubuntu 16.04 LTS, no support for OpenCV-based modules)
 
 It can however be run on **any other hardware, including any ordinary laptop or desktop computer**, running standard version of Debian or Ubuntu.
 
