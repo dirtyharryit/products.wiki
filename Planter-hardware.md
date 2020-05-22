@@ -22,9 +22,11 @@ Right now, it has drivers for 3 display devices:
 - [NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED) - text display for NanoPi-series devices (not compatible with Raspberry Pi or other hardware), 8 lines of text + 3 customizable buttons, comes with [fancy aluminum enclosure](https://botland.com.pl/pl/moduly-nanopi/9478-zestaw-complete-starter-kit-z-nanopi-neo2-512mb.html)
 
 This is the example look of Raspberry Pi 3B/3B+ with Pimoroni Blinkt!, in some random enclosure, with all LEDs enabled into random/demo colors:
+
 ![Blinkt example](https://botland.com.pl/39505-large_default/blinkt-8x-led-rgb-adresowane-nakladka-dla-raspberry-pi.jpg)
 
 This is the actual [recommended enclosure](https://botland.com.pl/pl/obudowy-do-raspberry-pi-3b/3863-obudowa-raspberry-pi-model-3b3b2b-simple-przezroczysta-matowa.html) (mat, semi-translucent):
+
 ![Enclosure](https://botland.com.pl/71941-large_default/obudowa-raspberry-pi-model-3b3b2b-simple-przezroczysta-matowa.jpg)
 
 
