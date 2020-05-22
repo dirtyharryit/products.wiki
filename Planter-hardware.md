@@ -52,3 +52,55 @@ How to distinguish between them? Connect any cheap LED light or any other **pass
 - Anker PowerCore Slim 5000
 
 # Which hardware should I choose?
+
+**There is no single optimal version of Planter hardware.** Each type comes with different limitations:
+
+#### Platforms with just 512MB RAM
+
+- Raspberry Pi Zero
+- NanoPi NEO2
+
+Both these platforms doesn't support anything more than simple data interception and/or planting - no face detection/recognition, no Jericho engine etc. Additionally Raspberry Pi Zero comes with no built-in network interface.
+
+On the other hand, NanoPi NEO2 comes with the best enclosure:
+- smallest one, elegant
+- 8-line text LCD display
+- 3 programmable buttons
+- stereo jack with microphone support and sound quality good enough to disguise the whole device as music player/streamer
+
+#### Raspberry Pi 3B
+
+The best model for simple data interception and/or planting opetations:
+
+- the most common to buy/replace, and one of the cheapest
+- the most power efficient and stable when underpowered
+- no need for fan, no thermal related problems (like in 4B)
+- the biggest choice of enclosures (easier to disguise/hide)
+- has 4 USB ports
+- powerful enough to handle 4 simultaneous operations
+- powerful enough for face detection/recognition
+- only 1GB RAM, not enough performance for faceswap operations
+
+#### Raspberry Pi 3B+
+
+In most cases, you should avoid this model:
+
+- performance only a bit better than 3B
+- much more power hungry, and less stable when underpowered
+- but is the only model really 100% compatible with Waveshare RGB LED Hat
+
+#### Raspberry Pi 4B
+
+- 4B model is 6-7x more powerful than 3B, and has 2 or 4 GB RAM
+- 2 real USB 3.0 ports
+- Gigabit Ethernet port
+v- enough performance/RAM for altering photos by Jericho engine and faceswap operations on single photos
+- very serious power requirements - problematic to find a good power bank
+- overheating problems, requires external fan
+- using GPIO conneco
+
+####
+
+- Asus TinkerBoard
+
+
