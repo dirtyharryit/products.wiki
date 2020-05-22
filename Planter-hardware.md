@@ -21,6 +21,10 @@ Right now, it has drivers for 3 display devices:
 - [Waveshare RGB LED Hat](https://botland.com.pl/pl/raspberry-pi-hat-klawiatury-i-wyswietlacze/8869-rgb-led-hat-nakladka-do-raspberry-pi-4b3b3bzero-waveshare-12725.html) - this option allows displaying more detailed data about internal operations, especially when working with multi-partition USB drives, unfortunately works stable only with Raspberry Pi 3B+ model
 - [NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED) - text display for NanoPi-series devices (not compatible with Raspberry Pi or other hardware), 8 lines of text + 3 customizable buttons, comes with [fancy aluminum enclosure](https://botland.com.pl/pl/moduly-nanopi/9478-zestaw-complete-starter-kit-z-nanopi-neo2-512mb.html)
 
+Planter core application emits "events" instead of directly communicating with the display, so writing new drivers is very easy. The only limitation is that the device has to use GPIO, not HDMI.
+
+### Examples
+
 This is the example look of Raspberry Pi 3B/3B+ with Pimoroni Blinkt!, in some random enclosure, with all LEDs enabled into random/demo colors:
 
 ![Blinkt example](https://botland.com.pl/39505-large_default/blinkt-8x-led-rgb-adresowane-nakladka-dla-raspberry-pi.jpg)
