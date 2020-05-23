@@ -70,15 +70,15 @@ On the other hand, NanoPi NEO2 comes with the best enclosure:
 
 #### Raspberry Pi 3B
 
-The best model for simple data interception and/or planting opetations:
+**The best model for working in the field, doing simple data interception and/or planting opetations:**
 
 - the most common to buy/replace, and one of the cheapest
 - the most power efficient and stable when underpowered
 - no need for fan, no thermal related problems (like in 4B)
 - the biggest choice of enclosures (easier to disguise/hide)
 - has 4 USB ports
-- powerful enough to handle 4 simultaneous operations
-- powerful enough for face detection/recognition
+- powerful enough to handle up to 3-4 simultaneous operations
+- powerful enough for face detection/recognition on photos
 - only 1GB RAM, not enough performance for faceswap operations
 
 #### Raspberry Pi 3B+
