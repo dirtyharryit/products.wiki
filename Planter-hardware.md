@@ -91,16 +91,15 @@ In most cases, you should avoid this model:
 
 #### Raspberry Pi 4B
 
-- 4B model is 6-7x more powerful than 3B, and has 2 or 4 GB RAM
-- 2 real USB 3.0 ports
-- Gigabit Ethernet port
-v- enough performance/RAM for altering photos by Jericho engine and faceswap operations on single photos
+- 4B model is 6-7x more powerful than 3B, and has 2 or 4 GB RAM, 2 real USB 3.0 ports and Gigabit Ethernet port
+- enough performance/RAM for altering photos by Jericho engine and faceswap operations on single photos
 - very serious power requirements - problematic to find a good power bank
-- overheating problems, requires external fan
-- using GPIO conneco
+- overheating problems, requires external fan (or run it only for very short times, or in winter temperatures)
+- attaching display (Blinkt, Waveshare or any other) and fan at the same time requires soldering - and fan may possibly require often replacements after working in the field, in bad conditions (which means frequent soldering)
+- overall: 4B is good either for very quick operations, done rarely, or for rather stationary use
 
-####
+#### Asus Tinker Board
 
-- Asus TinkerBoard
-
-
+- absolutely best performance to heat/power consumption ratio, and doesn't need fan!
+- Tinker Board is advertised as (mostly) compatible with Raspberry Pi - in fact it has a lot of small but annoying differences - getting through them is easy, if you have some IT/admin/devops experience
+- [drivers for Pimoroni Blinkt!](https://tinkerboarding.co.uk/forum/thread-565.html)
