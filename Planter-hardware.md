@@ -1,6 +1,6 @@
 # Base OS and hardware
 
-Dirty Harry Planter is designed to be run on any recent Debian/Raspbian/Ubuntu version.
+Dirty Harry Planter is designed to be run on [any recent Debian/Raspbian/Ubuntu version](Planter-OS-support).
 
 It was tested with the following hardware:
 
