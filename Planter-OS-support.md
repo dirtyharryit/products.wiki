@@ -2,9 +2,15 @@ Dirty Harry Planter is designed to be run on **any recent Debian/Raspbian/Ubuntu
 
 ### standard hardware
 
-#### standard Debian and Ubuntu
+These Debian/Ubuntu versions are tested in both 32-bit and 64-bit versions on standard computer hardware:
 
-These Debian/Ubuntu versions are tested in both 32-bit and 64-bit versions on standard computer hardware (Dell OptiPlex desktop computers, MSI and Acer laptops):
+- Dell OptiPlex desktop computers, several models from Core 2 Duo to Core i7-9700
+- HP Microservers G8 and G10 (with AMD CPU)
+- Acer laptops
+- MSI laptops (including Apache model known to have PCIe bus problems on Linux)
+- VirtualBox
+
+#### standard Debian and Ubuntu
 
 - Debian Jessie (released 2015-04-25)
 - Debian Stretch (released 2017-06-17)
