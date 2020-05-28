@@ -51,6 +51,7 @@ How to distinguish between them? Connect any cheap LED light or any other **pass
 ### Recommended power banks
 
 - Anker PowerCore Slim 5000
+![Anker PowerCore Slim 5000](https://cdn.shopify.com/s/files/1/0262/6954/8641/products/tajori-anker-powercore-slim-5000-mah-black-1739052384285_256x.jpg)
 
 # Which hardware should I choose?
 
