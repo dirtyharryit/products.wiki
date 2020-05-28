@@ -19,6 +19,7 @@ Dirty Harry Planter can be run "blindly" (without any display attached, which is
 Right now, it has drivers for 3 display devices:
 
 - [Pimoroni Blinkt!](https://shop.pimoroni.com/products/blinkt) - recommended choice, works with all Raspberry Pi models, very power-efficient
+![Pimoroni Blinkt!](https://cdn.shopify.com/s/files/1/0174/1800/products/Blinkt_67c0ebde-d0ab-474f-be1a-3a05b1e35489_256x256.JPG)
 - [Waveshare RGB LED Hat](https://botland.com.pl/pl/raspberry-pi-hat-klawiatury-i-wyswietlacze/8869-rgb-led-hat-nakladka-do-raspberry-pi-4b3b3bzero-waveshare-12725.html) - this option allows displaying more detailed data about internal operations, especially when working with multi-partition USB drives, unfortunately works stable only with Raspberry Pi 3B+ model
 - [NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED) - text display for NanoPi-series devices (not compatible with Raspberry Pi or other hardware), 8 lines of text + 3 customizable buttons, comes with [fancy aluminum enclosure](https://botland.com.pl/pl/moduly-nanopi/9478-zestaw-complete-starter-kit-z-nanopi-neo2-512mb.html)
 
