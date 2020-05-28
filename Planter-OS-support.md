@@ -34,7 +34,7 @@ Ubuntu 12.04 LTS and 14.04 LTS were tested with older (2017) versions of Planter
 
 #### Devuan
 
-Devuan is a fork of Debian that uses sysvinit or OpenRC instead of systemd, which is the default in newer Debian releases. Dirty Harry Planter relies on systemd events for detecting USB devices, for it won't work properly on Devuan.
+Devuan is a fork of Debian that uses sysvinit or OpenRC instead of systemd, which is the default in newer Debian releases. Dirty Harry Planter relies on systemd events for detecting USB devices, so it won't work properly on Devuan.
 
 #### Red Hat Enterprise Linux, CentOS, Oracle Linux, clones
 
