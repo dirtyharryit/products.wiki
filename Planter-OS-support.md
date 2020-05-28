@@ -28,6 +28,7 @@ Ubuntu 12.04 LTS and 14.04 LTS were tested with older (2017) versions of Planter
 - Raspbian Buster (Raspberry Pi models 3B, 3B+ and 4B)
 - TinkerOS (modified Debian Stretch, Asus Tinker Board)
 - Ubuntu 16.04 LTS FriendlyELEC (NanoPi NEO-series devices)
+- Ubuntu 20.04 LTS (Raspberry Pi model 4B, both 32-bit and 64-bit versions)
 
 ### systems NOT supported
 
