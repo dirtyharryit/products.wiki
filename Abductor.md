@@ -24,3 +24,10 @@ The power of Abductor comes from the combination of 3 aspects:
 ## Additional features
 
 - it can cooperate with Bash Bunny, Rubber Ducky and other similar devices
+- it works with any Windows version since XP SP1
+
+## Data writing
+
+- it can compress data on-the-fly using RAR (provided as a part of the solution) to have only 1-2 streams of data written to target device, so it can work optimally with small but slow pen drives (eg. SanDisk Ultra Fit 256GB)
+- it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
+- it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
