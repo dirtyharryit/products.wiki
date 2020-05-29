@@ -1,9 +1,10 @@
 # Overview
 
-Abductor is a Windows-based software for very quick computer data interception to USB drive. It can enumerate:
+Abductor is a Windows-based software for very quick computer data interception to USB drive. It can enumerate and copy:
 
 - local drives (including encrypted but mounted or mountable without password dialog, eg. Bitlocker)
 - other local devices (eg. CD/DVD)
+- connected external drives
 - network shares: mounted as drives, or even not mounted, but not requiring password (yet)
 - databases on local MSSQL instances that don't require password
 - various computer/network settings
@@ -19,7 +20,7 @@ The power of Abductor comes from the combination of 3 aspects:
 
 2. It doesn't just copy everything - the heart of Abductor is **data valuability classifier**, that copies data in proper order, so if the operation will be aborted after eg. 30 seconds, you already have the most valuable data that was possible to copy during such time
 
-3. It can automatically detect and evade detection by several DLP software, eg. Safetica, ObserveIT, or McAfee DLP. Also, it can avoid UAC prompts and password dialogs, so it works fully transparent.
+3. It can automatically detect and evade detection by several DLP software, eg. Safetica, ObserveIT, or McAfee DLP. Also, it can avoid UAC prompts and password dialogs, so it works fully transparent. In some circumstances, it can automatically elevate its own privileges.
 
 ## Additional features
 
@@ -28,6 +29,6 @@ The power of Abductor comes from the combination of 3 aspects:
 
 ## Data writing
 
-- it can compress data on-the-fly using RAR (provided as a part of the solution) to have only 1-2 streams of data written to target device, so it can work optimally with small but slow pen drives (eg. SanDisk Ultra Fit 256GB)
+- it can compress data on-the-fly using RAR (provided as a part of the solution) to have only 1-2 data write streams to target device, so it can work optimally with small but slow pen drives (eg. SanDisk Ultra Fit 256GB)
 - it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
 - it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
