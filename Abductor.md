@@ -3,9 +3,9 @@
 Abductor is a Windows-based software for very quick computer data interception to USB drive. It can enumerate and copy:
 
 - local drives (including encrypted but mounted or mountable without password dialog, eg. Bitlocker)
+- connected USB/other external drives (including encrypted but mounted or mountable without password dialog, eg. Bitlocker)
 - other local devices (eg. CD/DVD)
-- connected external drives
-- network shares: mounted as drives, or even not mounted, but not requiring password (yet)
+- network shares: mounted as drives, or even not mounted, but known and not requiring password (yet)
 - databases on local MSSQL instances that don't require password
 - various computer/network settings
 
@@ -32,6 +32,12 @@ The power of Abductor comes from the combination of 3 aspects:
 - it can compress data on-the-fly using RAR (provided as a part of the solution) to have only 1-2 data write streams to target device, so it can work optimally with small but slow pen drives (eg. SanDisk Ultra Fit 256GB)
 - it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
 - it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
+
+# Data valuability classifier
+
+The whole Abductor solution is built around the idea, that **some data can be more precious/valuable than others**. Both for attacker, and for the victim.
+
+Classifier uses a set of rules, that implement this idea, to identify the most valuable data on the computer, and copy them to your drive in the best possible order: descending the value. It guarantees, that if you need to break the process after eg. 30 seconds, 4 minutes, 1 hour etc., you will still have the most valuable data, that were possible to copy in that time and conditions.
 
 # Licensing
 
