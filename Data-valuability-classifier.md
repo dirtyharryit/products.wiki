@@ -16,7 +16,7 @@ For example:
 TL;DR because usually there is no time.
 
 Imagine a jewelry store, for example like this one:
-![Example jewelry store](https://medias.fashionnetwork.com/image/upload/v1/medias/7238cb7625b5fd4a2e66f6187577f1bb1927531.jpg)
+![Example jewelry store](https://i.pinimg.com/originals/98/98/1c/98981c527f88ff913c4e3f4ca447fc7e.jpg)
 
 - there are many places with jewellery, of different types, quality and prices
 - there is no time to take them all, since after 30-90 seconds, the whole store will be surrounded by the police
