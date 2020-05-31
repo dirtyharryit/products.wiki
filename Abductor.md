@@ -33,6 +33,17 @@ The power of Abductor comes from the combination of 3 aspects:
 - it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
 - it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
 
+# What kinds of data are recognized?
+
+Our standard version is tuned to recognize polish data and applications:
+- various documents, photos and other unstructured user-generated data (as described above)
+- legal - eg. notary/attorney data and access to central registries (by penetrating installed software, mainly Wolters Kluwer products)
+- medical (by penetrating installed software, eg. Kamsoft, DrEryk, Comarch)
+- from ERP systems of various size (from small "Symfonia" systems up to Oracle deployments)
+- source code (separating the actual code from artifacts and other unneeded stuff, eg. Android user projects from Android AVD images)
+
+We can prepare rules specific for any other country. However, in some cases we may need customer's assistance in getting access to some specialized/restricted software.
+
 # Licensing and legal info
 
 Abductor is a closed source software, available to buy only for police officers, special agents and corporate red teams. Its usage is always a subject to local legislation, and the user is solely responsible for all potential law infringements and/or misfeasances of duties.
