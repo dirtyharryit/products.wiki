@@ -18,7 +18,7 @@ TL;DR because usually there is no time.
 Imagine a jewelry store, for example like this one:
 ![Example jewelry store](https://i.pinimg.com/originals/98/98/1c/98981c527f88ff913c4e3f4ca447fc7e.jpg)
 
-- there are many places with jewellery, of different types, quality and prices
+- there are many places with jewellery, of different types, quality and prices - literally **thousands** of cheap rings and necklaces
 - there is no time to take them all, since after 30-90 seconds, the whole store will be surrounded by the police
 - the key to successful robbery is to identify the most valuable items, grab only them, and flee until it's still possible
 
