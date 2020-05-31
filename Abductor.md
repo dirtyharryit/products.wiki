@@ -33,12 +33,6 @@ The power of Abductor comes from the combination of 3 aspects:
 - it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
 - it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
 
-# Data valuability classifier
-
-The whole Abductor solution is built around the idea, that **some data can be more precious/valuable than others**. Both for attacker, and for the victim.
-
-Classifier uses a set of rules, that implement this idea, to identify the most valuable data on the computer, and copy them to your drive in the best possible order: descending the value. It guarantees, that if you need to break the process after eg. 30 seconds, 4 minutes, 1 hour etc., you will still have the most valuable data, that were possible to copy in that time and conditions.
-
 # Licensing
 
 Abductor is a closed source software, available to buy only for police officers, special agents and corporate red teams. Its usage is always a subject to local legislation, and the user is solely responsible for all potential law infringements and/or misfeasances of duties. Intention of this site and product, is not an incitement for a crime. Rather, Abductor is mainly intended to for use in countries, where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
