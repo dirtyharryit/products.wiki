@@ -18,7 +18,7 @@ The power of Abductor comes from the combination of 3 aspects:
 - in stealth mode - hidden as 1 of 10 anti-virus products, that is automatically detected on the computer (eg. AVG, ESET, BitDefender, Kaspersky, McAfee and others)
 - in disguised mode - disguised as eg. music player, Excel spreadsheet (that automatically uses either Excel of LibreOffice, and IS a fully-working spreadsheet) or other program (there are over 60 prepared ready-to-use disguises, all of which resembles some real functionality, including highly specialized software for many brands)
 
-2. It doesn't just copy everything - the heart of Abductor is **data valuability classifier**, that copies data in proper order, so if the operation will be aborted after eg. 30 seconds, you already have the most valuable data that was possible to copy during such time
+2. It doesn't just copy everything - the heart of Abductor is [**data valuability classifier**](Data-valuability-classifier), that copies data in proper order, so if the operation will be aborted after eg. 30 seconds, you already have the most valuable data that was possible to copy during such time.
 
 3. It can automatically detect and evade detection by several DLP software, eg. Safetica, ObserveIT, or McAfee DLP. Also, it can avoid UAC prompts and password dialogs, so it works fully transparent. In some circumstances, it can automatically elevate its own privileges.
 
@@ -47,4 +47,4 @@ More information is available after signing a Non-Disclosure Agreement.
 
 # Pricing
 
-Abductor pricing starts with as low as $20000, and always includes preparing a custom version for each client.
+Abductor pricing starts with as low as $20.000 (excluding taxes), and always includes preparing a custom version for each client.
