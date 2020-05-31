@@ -1,8 +1,16 @@
 # The idea
 
 The whole [Abductor](Abductor) solution is built around the idea, that:
-- some data on each computer **can be more precious/valuable than others** - both for their owner, and for attacker/agent (eg. a private diary with many interesting details is usually more valuable than random invoices, which in turn are more valuable than browser history, which in turn is more valuable than some system files)
+- some data on each computer **can be more precious/valuable than others** - both for their owner, and for attacker/agent
 - it is possible to implement a mechanism, that will roughly estimate the value of given file or directory (of course with some level of uncertainty) and will arrange the proper order of copying such files/directories to external drive
+
+For example:
+
+- a private diary with many interesting personal details is usually more valuable than random PDF invoices
+- these random PDF invoices are usually still more valuable than unfiltered browser history
+- this browser history is usually more valuable than directory with application installers
+- and these installers are more valuable than Windows system files
+
 
 
 # Solution
