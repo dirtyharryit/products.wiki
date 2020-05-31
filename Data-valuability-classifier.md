@@ -29,7 +29,7 @@ Imagine a jewelry store, for example like this one:
 - even after the action is finished
 
 So it is critical to perform the attack:
-- disguised
+- in hidden or disguised form
 - as fast as possible
 
 # The solution
