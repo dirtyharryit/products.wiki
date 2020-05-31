@@ -6,11 +6,31 @@ The whole [Abductor](Abductor) solution is built around the idea, that:
 
 For example:
 
-- a private diary with many interesting personal details is usually more valuable than random PDF invoices
+- a private diary with many interesting personal details and confessions, plans etc., is usually more valuable than random PDF invoices
 - these random PDF invoices are usually still more valuable than unfiltered browser history
 - this browser history is usually more valuable than directory with application installers
 - and these installers are more valuable than Windows system files
 
+# Why don't just copy everything?
+
+TL;DR because usually there is no time.
+
+Imagine a jewelry store, for example like this one:
+![Example jewelry store](https://medias.fashionnetwork.com/image/upload/v1/medias/7238cb7625b5fd4a2e66f6187577f1bb1927531.jpg)
+
+- there are many places with jewellery, of different types, quality and prices
+- there is no time to take them all, since after 30-90 seconds, the whole store will be surrounded by the police
+- the key to successful robbery is to identify the most valuable items, grab only them, and flee until it's still possible
+
+Copying data from someone's computer resembles the same problem:
+
+- attacker has a **very limited time**
+- there can be consequences (eg. legal), if the owner finds out, that his/her computer is being copied
+- even after the action is finished
+
+So it is critical to perform the attack:
+- disguised
+- as fast as possible
 
 
 # Solution
