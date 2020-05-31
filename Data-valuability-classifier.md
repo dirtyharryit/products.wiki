@@ -41,7 +41,7 @@ Data valuability classifier uses a set of rules, that implement this idea, to id
 Our standard version is tuned to recognize polish data and applications:
 - various documents, photos and other unstructured user-generated data (as described above)
 - legal - eg. notary/attorney data and access to central registries (by penetrating installed software, mainly Wolters Kluwer products)
-- medical (by penetrating installed software, eg. Kamsoft, DrEryk, Comarch)
+- medical (by penetrating installed software: Kamsoft, DrEryk, Comarch)
 - from ERP systems of various size (from small "Symfonia" systems up to Oracle deployments)
 - source code (separating the actual code from artifacts and other unneeded stuff, eg. Android user projects from Android AVD images)
 
