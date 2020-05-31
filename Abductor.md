@@ -33,9 +33,11 @@ The power of Abductor comes from the combination of 3 aspects:
 - it can copy data using `robocopy` tool, either system version or provided one, to leverage fast SSD portable drives, or Bash Bunny internal drive
 - it can detect the best mode automatically, or can be configured to try to use the preferred mode if possible
 
-# Licensing
+# Licensing and legal info
 
-Abductor is a closed source software, available to buy only for police officers, special agents and corporate red teams. Its usage is always a subject to local legislation, and the user is solely responsible for all potential law infringements and/or misfeasances of duties. Intention of this site and product, is not an incitement for a crime. Rather, Abductor is mainly intended to for use in countries, where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
+Abductor is a closed source software, available to buy only for police officers, special agents and corporate red teams. Its usage is always a subject to local legislation, and the user is solely responsible for all potential law infringements and/or misfeasances of duties.
+
+Intention of this product, is not an incitement for a crime. Rather, Abductor is mainly intended to for use in countries (eg. China, Brazil etc.), where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
 
 More information is available after signing a Non-Disclosure Agreement.
 
