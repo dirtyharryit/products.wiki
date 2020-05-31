@@ -20,7 +20,7 @@ The power of Abductor comes from the combination of 3 aspects:
 
 2. It doesn't just copy everything - the heart of Abductor is [**data valuability classifier**](Data-valuability-classifier), that copies data in proper order, so if the operation will be aborted after eg. 30 seconds, you already have the most valuable data that was possible to copy during such time.
 
-3. It can automatically detect and evade detection by several DLP software, eg. Safetica, ObserveIT, or McAfee DLP. Also, it can avoid UAC prompts and password dialogs, so it works fully transparent. In some circumstances, it can automatically elevate its own privileges.
+3. It can automatically detect and evade detection by several DLP software, eg. Safetica, ObserveIT, or McAfee DLP. Also, it can avoid UAC prompts and password dialogs, so it works fully transparent. In some circumstances, it can automatically elevate its own privileges. And, if possible, it uses a system version of `robocopy` tool to avoid restrictions imposed by SRP, AppLocker or other tools.
 
 ## Additional features
 
