@@ -22,7 +22,7 @@ Imagine a jewelry store, for example like this one:
 - there is no time to take them all, since after 30-90 seconds, the whole store will be surrounded by the police
 - the key to successful robbery is to identify the most valuable items, grab only them, and flee until it's still possible
 
-Copying data from someone's computer resembles the same problem:
+### Copying data from someone's computer resembles the same problem:
 
 - attacker has a **very limited time**
 - there can be consequences (eg. legal), if the owner finds out, that his/her computer is being copied
