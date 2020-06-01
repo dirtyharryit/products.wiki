@@ -9,18 +9,20 @@ It works as separate operating systems, booted from USB drive, so:
 
 # When [Abductor](Abductor)?
 
+1. Windows is running,
+2. screen is not locked,
+3. you have physical access to keyboard and USB port.
+
 - you are extremely short on time
-- Windows is booted
-- screen is not locked
 - possibly you can even trick user to connect the device and run the solution (eg. to play mp3 music)
+- or you work on a someone's computer (eg. on workshop), but can't connect/run anything suspicious
 - you want access also to network shares
 
 # When Kali?
 
-- you have more time (but still not enough to do everything yourself), or you are an agent, not IT guy
-- computer/Windows is off...
-- or the screen is locked...
-- or the computer is very tightly protected and you don't want to risk detection
+- you have more time (eg. 10-30 minutes total)
+- computer/Windows is off, or the screen is locked, or you don't have USB access
+- the computer is very tightly protected and you don't want to risk detection
 
 # Licensing
 
