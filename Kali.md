@@ -17,7 +17,38 @@ It works as separate operating systems, booted from USB drive, so:
 
 # When Kali?
 
-- you have more time (but still not enough to do everything yourself, or you are an agent, not IT guy)
+- you have more time (but still not enough to do everything yourself), or you are an agent, not IT guy
 - computer/Windows is off...
-- or screen is locked...
+- or the screen is locked...
 - or the computer is very tightly protected and you don't want to risk detection
+
+# Additional features in commercial versions
+
+### exclusions
+
+### FTP access
+
+Kali can look for Total Commander's `wcx_ftp.ini` files with encrypted passwords to FTP servers, automatically decode these passwords, connect to these FTP servers, and copy data from them to USB drive.
+
+The advantage of this technique is clear: FTP servers sees (and logs) the copied files from the victim computer, not from your private computer.
+
+### face detection and recognition
+
+Kali can leverage OpenCV library to detect and recognize faces on copied photos.
+
+# Licensing
+
+Kali comes in two different versions:
+- commercial, available to buy only for police officers, special agents and similar authorized people
+- open source, available for corporate red teams and IT security researchers
+
+Usage of any of these versions is always a subject to local legislation, and the user is solely responsible for all potential law infringements and/or misfeasances of duties.
+
+Intention of this product, is not an incitement for a crime. Rather, Kali is mainly intended to for use in countries (eg. China, Brazil etc.), where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
+
+## open source components
+
+- Kali Linux
+- OpenCV
+- algorithm copied from https://github.com/theevilbit/tcpwrecovery
+- open source parts published here: https://github.com/pisecurity
