@@ -53,7 +53,7 @@ On the other hand, commercial version of Kali is meant for police officers, dete
 
 The main difference between open source and commercial versions of Kali is that open source version copies all contents of enumerated filesystems to your USB drive. Depending on the amount of data, and write speed of your chosen USB drive (especially if that's a pen drive instead of full SSD external drive), this can tak even multiple hours.
 
-The commercial version is equipped with a list of file/directory exclusions (including wildcards and multi-depth exclusions), which avoids wasting time on copying useless data, and speeds up the whole operation. At the time of writing these words, the exclusions list contains about 250 exclusions. And it allows **intercepting average computer with big amount on user-generated data in 6 to 20 minutes** (assuming fast CPU and Samsung SSD T5 as target drive).
+The commercial version is equipped with a list of file/directory exclusions (including wildcards and multi-depth exclusions), which avoids wasting time on copying useless data, and speeds up the whole operation. At the time of writing these words, the exclusions list contains about 250 exclusions. And it allows **intercepting average computer with big amount on user-generated data in 6 to 20 minutes instead of multiple hours** (assuming fast CPU and Samsung SSD T5 as target drive).
 
 ### FTP access
 
