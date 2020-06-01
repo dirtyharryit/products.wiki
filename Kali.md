@@ -47,7 +47,7 @@ On the other hand, commercial version of Kali is meant for police officers, dete
 - algorithm copied from https://github.com/theevilbit/tcpwrecovery
 - open source parts published here: https://github.com/pisecurity
 
-# Additional features in commercial version
+# The power of commercial version
 
 ### support for file/directory exclusions
 
