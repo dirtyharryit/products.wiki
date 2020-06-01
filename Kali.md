@@ -34,14 +34,14 @@ Intention of this product, is not an incitement for a crime. Rather, Kali is mai
 
 ## is it safe to make the open source version available for anyone?
 
-We believe that yes. The difference between IT security researchers', or corporate red teams' work, and police/detective/agent's work, is that the first ones work in a controlled environment, where penetration tests can be prepared in cooperation with business teams, physical security and other engaged people in a way, that will give enough time to use Kali in the open source version. And in fact, there are more powerful tools already available.
+We believe that yes. The difference between IT security researchers', or corporate red teams' work, and police/detective/agent's work, is that the first ones work in a controlled environment, where penetration tests can be prepared in cooperation with business teams, physical security and other engaged people in a way, that will give enough time to use Kali in the open source version. And in fact, there are more powerful tools already available. So, releasing free version of Kali as open source and making it available to anyone, doesn't create any threat.
 
-At the same time, commercial version is meant for police officers, detectives, special agents etc., who work against **real suspects** in real situations, when asking for more time is impossible.
+On the other hand, commercial version of Kali is meant for police officers, detectives, special agents etc., who work against **real suspects** in real situations, when asking for more time is impossible.
 
 ## open source components
 
 - Kali Linux (https://cdimage.kali.org/kali-2020.1b/kali-linux-2020.1b-live-i386.iso)
-- OpenCV
+- OpenCV (https://opencv.org/)
 - algorithm copied from https://github.com/theevilbit/tcpwrecovery
 - open source parts published here: https://github.com/pisecurity
 
