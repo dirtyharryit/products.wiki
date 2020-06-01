@@ -32,13 +32,11 @@ Usage of any of these versions is always a subject to local legislation, and the
 
 Intention of this product, is not an incitement for a crime. Rather, Kali is mainly intended to for use in countries (eg. China, Brazil etc.), where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
 
-## is open source version safe for public release?
+## is it safe to make the open source version available for anyone?
 
-We believe that yes. The difference between IT security researchers', or corporate red teams' work, and police/detective/agent's work, is that the first ones work in a controlled environment, where penetration tests can be prepared in cooperation with business teams, physical security and other engaged people in a way, that will give enough time to use Kali in the open source version.
+We believe that yes. The difference between IT security researchers', or corporate red teams' work, and police/detective/agent's work, is that the first ones work in a controlled environment, where penetration tests can be prepared in cooperation with business teams, physical security and other engaged people in a way, that will give enough time to use Kali in the open source version. And in fact, there are more powerful tools already available.
 
-At the same time, commercial version is meant for police officers, detectives, special agents etc. against **real suspects** in situations, when asking for more time is impossible.
-
-...
+At the same time, commercial version is meant for police officers, detectives, special agents etc., who work against **real suspects** in real situations, when asking for more time is impossible.
 
 ## open source components
 
@@ -53,7 +51,7 @@ At the same time, commercial version is meant for police officers, detectives, s
 
 The main difference between open source and commercial versions of Kali is that open source version copies all contents of enumerated filesystems to your USB drive. Depending on the amount of data, and write speed of your chosen USB drive (especially if that's a pen drive instead of full SSD external drive), this can tak even multiple hours.
 
-The commercial version is equipped with a list of file/directory exclusions (including wildcards and multi-depth exclusions), which avoids wasting time on copying useless data, and speeds up the whole operation. At the time of writing these words, the exclusions list contains about 250 exclusions.
+The commercial version is equipped with a list of file/directory exclusions (including wildcards and multi-depth exclusions), which avoids wasting time on copying useless data, and speeds up the whole operation. At the time of writing these words, the exclusions list contains about 250 exclusions. And it allows intercepting average computer with big amount on user-generated data in 6 to 20 minutes (assuming fast CPU and Samsung SSD T5 as target drive).
 
 ### FTP access
 
@@ -63,4 +61,4 @@ The advantage of this technique is clear: FTP servers sees (and logs) the copied
 
 ### face detection and recognition
 
-Kali can leverage OpenCV library to detect and recognize faces on copied photos.
+Kali can leverage OpenCV library to detect and recognize faces on copied photos, and can be integrated with our [Face](Face) solution.
