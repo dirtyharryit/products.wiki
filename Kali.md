@@ -22,20 +22,6 @@ It works as separate operating systems, booted from USB drive, so:
 - or the screen is locked...
 - or the computer is very tightly protected and you don't want to risk detection
 
-# Additional features in commercial versions
-
-### exclusions
-
-### FTP access
-
-Kali can look for Total Commander's `wcx_ftp.ini` files with encrypted passwords to FTP servers, automatically decode these passwords, connect to these FTP servers, and copy data from them to USB drive.
-
-The advantage of this technique is clear: FTP servers sees (and logs) the copied files from the victim computer, not from your private computer.
-
-### face detection and recognition
-
-Kali can leverage OpenCV library to detect and recognize faces on copied photos.
-
 # Licensing
 
 Kali comes in two different versions:
@@ -46,9 +32,35 @@ Usage of any of these versions is always a subject to local legislation, and the
 
 Intention of this product, is not an incitement for a crime. Rather, Kali is mainly intended to for use in countries (eg. China, Brazil etc.), where using such tools is legal, or at most, can be a subject to possible disciplinary (not legal) action between the end user and his/her employer.
 
+## is open source version safe for public release?
+
+We believe that yes. The difference between IT security researchers', or corporate red teams' work, and police/detective/agent's work, is that the first ones work in a controlled environment, where penetration tests can be prepared in cooperation with business teams, physical security and other engaged people in a way, that will give enough time to use Kali in the open source version.
+
+At the same time, commercial version is meant for police officers, detectives, special agents etc. against **real suspects** in situations, when asking for more time is impossible.
+
+...
+
 ## open source components
 
-- Kali Linux
+- Kali Linux (https://cdimage.kali.org/kali-2020.1b/kali-linux-2020.1b-live-i386.iso)
 - OpenCV
 - algorithm copied from https://github.com/theevilbit/tcpwrecovery
 - open source parts published here: https://github.com/pisecurity
+
+# Additional features in commercial version
+
+### support for file/directory exclusions
+
+The main difference between open source and commercial versions of Kali is that open source version copies all contents of enumerated filesystems to your USB drive. Depending on the amount of data, and write speed of your chosen USB drive (especially if that's a pen drive instead of full SSD external drive), this can tak even multiple hours.
+
+The commercial version is equipped with a list of file/directory exclusions (including wildcards and multi-depth exclusions), which avoids wasting time on copying useless data, and speeds up the whole operation. At the time of writing these words, the exclusions list contains about 250 exclusions.
+
+### FTP access
+
+Kali can look for Total Commander's `wcx_ftp.ini` files with encrypted passwords to FTP servers, automatically decode these passwords, connect to these FTP servers, and copy data from them to USB drive.
+
+The advantage of this technique is clear: FTP servers sees (and logs) the copied files from the victim computer, not from your private computer.
+
+### face detection and recognition
+
+Kali can leverage OpenCV library to detect and recognize faces on copied photos.
