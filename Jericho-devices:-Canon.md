@@ -1,3 +1,5 @@
+The following device list refers to [Jericho engine](Jericho).
+
 # Supported Canon photo cameras
 
 * Canon IXY Digital 50
