@@ -1,5 +1,7 @@
 The following device list refers to [Jericho engine](Jericho).
 
+If your suspect owns a photo camera model not listed below, we can still implement support for it on request.
+
 # Supported Canon photo cameras
 
 * Canon IXY Digital 50
