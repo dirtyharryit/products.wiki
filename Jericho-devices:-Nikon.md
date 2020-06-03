@@ -26,12 +26,12 @@ If your suspect owns a photo camera model not listed below, we can still impleme
 * Nikon COOLPIX S9100
 * Nikon COOLPIX S9700
 
-* Nikon E950 (COOLPIX E950)
-* Nikon E2500 (COOLPIX E2500)
-* Nikon E3700 (COOLPIX E3700)
-* Nikon E4100 (COOLPIX E4100)
-* Nikon E4800 (COOLPIX E4800)
-* Nikon E5600 (COOLPIX E5600)
+* Nikon E950 (COOLPIX 950)
+* Nikon E2500 (COOLPIX 2500)
+* Nikon E3700 (COOLPIX 3700)
+* Nikon E4100 (COOLPIX 4100)
+* Nikon E4800 (COOLPIX 4800)
+* Nikon E5600 (COOLPIX 5600)
 
 * Nikon D1X
 * Nikon D2Xs
