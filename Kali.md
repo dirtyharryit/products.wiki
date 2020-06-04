@@ -67,4 +67,4 @@ Kali can leverage OpenCV library to detect and recognize faces on copied photos,
 
 ### integration with Jericho engine
 
-Kali can use [Jericho](Jericho) engine to prepare photos and write them directly to the intercepted computer - assuming that the computer runs Linux with `ext3` or `ext4` filesystem. If you're interested specifically in Jericho, take a look at [Planter](Planter) device.
+Kali can use [Jericho](Jericho) engine to prepare photos and write them directly to the intercepted computer - assuming that the computer runs Linux with `ext3` or `ext4` filesystem, without any encryption. If you're interested specifically in Jericho, take a look at [Planter](Planter) device.
