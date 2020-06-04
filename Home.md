@@ -16,7 +16,7 @@
 
 1. [Face](Face) - face detection and recognition engine, based on OpenCV, integrated with Planter or Kali.
 
-2. [Jericho](Jericho) - Exif alteration engine supporting over 600 photo camera models, integrated with Planter or Kali.
+2. [Jericho](Jericho) - Exif alteration engine supporting [over 600 photo camera models](Jericho-supported-devices), integrated with Planter or Kali.
 
 3. [Celeb](Celeb) - experimental faceswap engine (Linux, standalone or for integration with other product).
 
